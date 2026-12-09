@@ -6,11 +6,11 @@ Writes a one-line description of one specific cat to /output/entry.txt.
 
 import os
 
-# One specific cat: her looks and history first, then the observed
-# behaviour (the ignored bed, the box), then the 4 a.m. face-sitting.
-WHO = "My cat is a grey, three-legged ex-stray "
-HABIT = "who ignores the $80 bed I bought her and sleeps in the box it came in, "
-CRIME = "waking me at 4 a.m. by sitting on my face."
+# Final text after a head-to-head against outside candidates: the deaf
+# Persian won - one cat, one exact habit, and the motive is pure cat.
+WHO = "A deaf white Persian who yells at the refrigerator at 4 AM "
+HABIT = "not for food, but because she likes how the compressor "
+CRIME = "vibrates against her chin."
 TEXT = WHO + HABIT + CRIME
 
 
