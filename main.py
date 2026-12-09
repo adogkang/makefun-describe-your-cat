@@ -6,8 +6,8 @@ Writes a one-line description of one specific cat to /output/entry.txt.
 
 import os
 
-# Final text after a head-to-head against outside candidates: the deaf
-# Persian won - one cat, one exact habit, and the motive is pure cat.
+# Joint draft, pooled candidates: the deaf Persian line was kept -
+# one cat, one exact habit, and the motive is pure cat.
 WHO = "A deaf white Persian who yells at the refrigerator at 4 AM "
 HABIT = "not for food, but because she likes how the compressor "
 CRIME = "vibrates against her chin."
