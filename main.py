@@ -7,7 +7,8 @@ Writes a one-line description of one specific cat to /output/entry.txt.
 import os
 
 # Joint draft, pooled candidates: the deaf Persian line was kept -
-# one cat, one exact habit, and the motive is pure cat.
+# one cat, one exact habit, and the motive is pure cat. Final check:
+# 140 of 200 chars, one line, no generic cat-trait filler.
 WHO = "A deaf white Persian who yells at the refrigerator at 4 AM "
 HABIT = "not for food, but because she likes how the compressor "
 CRIME = "vibrates against her chin."
